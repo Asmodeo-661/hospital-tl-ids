@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas este software o estos datos, cítalos como se indica a continuación."
+title: "hospital-tl-ids: transfer-learning-based intrusion detection on hospital network flows"
+type: software
+authors:
+  - family-names: "Huaman Yauricasa"
+    given-names: "Jusue"
+version: "1.0.0"
+date-released: "2026-11-20"
+repository-code: "https://github.com/Asmodeo-661/hospital-tl-ids"
+license: MIT
+keywords:
+  - intrusion detection
+  - transfer learning
+  - zero-day attacks
+  - healthcare
+  - Internet of Medical Things
