@@ -1,7 +1,7 @@
 # hospital-tl-ids
 
 **Transfer-learning-based intrusion detection on hospital network flows** — code, data and results of the article
-*Deep Transfer Learning-Based Intrusion Detection Framework for Healthcare Monitoring Networks: A Case Study*.
+*Evaluating Transfer Learning for Zero-Day Intrusion Detection under Label Scarcity in Hospital Network Traffic *.
 
 > **EN —** Reproducible code and data for adapting the five-stage transfer-learning IDS framework of Rodríguez et al. (2022)
 > to a hospital network-flow dataset (`hospital.csv`, 100,000 flows, 5 attack families). Zero-day attacks are evaluated with
